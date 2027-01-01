@@ -99,92 +99,91 @@ https://unils-my.sharepoint.com/:u:/r/personal/timothee_schellenberg_unil_ch/_la
 
 ### **Figures**
 
-_Figure 2 : Schéma complet de la chaîne de pré-traitement_
 ```{image} ./img/schema_chaine_schellenberg_timothee_fond_blanc.png
 :alt: schema_chaine_schellenberg_timothee_fond_blanc
 :class: bg-primary mb-1
 :width: 2000px
 :align: left
 ```
+_Figure 2 : Schéma complet de la chaîne de pré-traitement_
 
-_Figure 3 : Carte des lieux culturels de la ville de Lausanne_
 ```{image} ./img/lieux_culturels_lausanne.png
 :alt: lieux_culturels_lausanne
 :class: bg-primary mb-1
 :width: 2000px
 :align: left
 ```
+_Figure 3 : Carte des lieux culturels de la ville de Lausanne_
 
-_Figure 4 : Carte de la densité de lieux culturels par quartier (nb / km²)_
 ```{image} ./img/densite_lieux_culturel_linéaire.png
 :alt: densite_lieux_culturel_linéaire
 :class: bg-primary mb-1
 :width: 2000px
 :align: left
 ```
+_Figure 4 : Carte de la densité de lieux culturels par quartier (nb / km²)_
 
-_Figure 5 : Carte de la densité de lieux culturels par quartier (nb / km²), Échelle de couleur logarithmique_
 ```{image} ./img/densite_lieux_culturel_log.png
 :alt: densite_lieux_culturel_log
 :class: bg-primary mb-1
 :width: 2000px
 :align: left
 ```
+_Figure 5 : Carte de la densité de lieux culturels par quartier (nb / km²), Échelle de couleur logarithmique_
 
-_Figure 6 : Distribution du nombre de lieux culturels par quartier_
 ```{image} ./img/distribution_nb_lieux_culturels.png
 :alt: distribution_nb_lieux_culturels
 :class: bg-primary mb-1
 :width: 2000px
 :align: left
 ```
+_Figure 6 : Distribution du nombre de lieux culturels par quartier_
 
-_Figure 7 : Corrélations de Spearman et de Pearson_
 ```{image} ./img/corr_spearman_pearson.png
 :alt: corr_spearman_pearson
 :class: bg-primary mb-1
 :width: 2000px
 :align: left
 ```
+_Figure 7 : Corrélations de Spearman et de Pearson_
 
-_Figure 8 : Tableau des R², RMSE, MAE_
 ```{image} ./img/tableau_r2_rmse_mae.png
 :alt: tableau_r2_rmse_mae
 :class: bg-primary mb-1
 :width: 2000px
 :align: left
 ```
+_Figure 8 : Tableau des R², RMSE, MAE_
 
-_Figure 9 : Carte de la densité des lieux culturels prédite_
 ```{image} ./img/densite_predite.png
 :alt: densite_predite
 :class: bg-primary mb-1
 :width: 2000px
 :align: left
 ```
+_Figure 9 : Carte de la densité des lieux culturels prédite_
 
-_Figure 10 : Carte des résidus_
 ```{image} ./img/carte_residus.png
 :alt: carte_residus
 :class: bg-primary mb-1
 :width: 2000px
 :align: left
 ```
+_Figure 10 : Carte des résidus_
 
-_Figure 11 : Tableau des résultats_
 ```{image} ./img/results_densite_culturelle_loo.png
 :alt: results_densite_culturelle_loo
 :class: bg-primary mb-1
 :width: 2000px
 :align: left
 ```
+_Figure 11 : Tableau des résultats_
 
-_Figure 12 : Carte de l'incertitude des prédictions_
 ```{image} ./img/incertitudes_predictions.png
 :alt: incertitudes_predictions
 :class: bg-primary mb-1
 :width: 2000px
 :align: left
 ```
-
+_Figure 12 : Carte de l'incertitude des prédictions_
 
