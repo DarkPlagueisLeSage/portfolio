@@ -35,6 +35,7 @@ Ce tableau décrit brièvement les données d'origine utilisées pour mon projet
 | Revenu annuel médian en francs par quartier lausannois | source_revenu_annuel_median | Ville de Lausanne | table | [Lausanne](https://www.lausanne.ch/dam/jcr:f1190c27-428b-4b2b-962a-398fb3ddacda/Les-nombres-une-ville-Edition-2019-web.pdf) [chapitre 6]⁸ | 04.11.2026 | — | — | variable explicative |
 | Théâtres | source_theatres_poly | Contributeurs OpenStreetMap | vecteur (polygone) | [Overpass-turbo](https://overpass-turbo.eu/)⁹ | 05.11.2026 | EPSG:4326 - WGS 84 | — | variable à expliquer |
 | Théâtres | source_theatres_pt | Contributeurs OpenStreetMap | vecteur (point) | [Overpass-turbo](https://overpass-turbo.eu/)¹⁰ ¹¹ | 05.11.2026 | EPSG:4326 - WGS 84 | — | variable à expliquer |
+
 _Figure 1 : Tableau des données_
 
 <p style="text-align: justify">¹Des informations complémentaires à ce tableau sont disponibles dans le notebook maître, notamment concernant l'extraction des lieux culturels. Il se peut que le site de la ville de Lausanne soit inactif.</p>
