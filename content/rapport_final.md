@@ -100,36 +100,91 @@ https://unils-my.sharepoint.com/:u:/r/personal/timothee_schellenberg_unil_ch/_la
 ### **Figures**
 
 _Figure 2 : Schéma complet de la chaîne de pré-traitement_
-<img width="2409" height="423" alt="schema_chaine_schellenberg_timothee_fond_blanc" src="https://github.com/user-attachments/assets/b95124fc-6f66-4644-a997-8aefcdef9c9e" />
+```{image} ./img/schema_chaine_schellenberg_timothee_fond_blanc.png
+:alt: schema_chaine_schellenberg_timothee_fond_blanc
+:class: bg-primary mb-1
+:width: 2000px
+:align: left
+```
 
 _Figure 3 : Carte des lieux culturels de la ville de Lausanne_
-<img width="2452" height="2462" alt="lieux_culturels_lausanne" src="https://github.com/user-attachments/assets/55d7db7e-4285-45cc-af03-a0f073f52e73" />
+```{image} ./img/lieux_culturels_lausanne.png
+:alt: lieux_culturels_lausanne
+:class: bg-primary mb-1
+:width: 2000px
+:align: left
+```
 
 _Figure 4 : Carte de la densité de lieux culturels par quartier (nb / km²)_
-<img width="2682" height="2466" alt="densite_lieux_culturel_linéaire" src="https://github.com/user-attachments/assets/33ad79b7-cd86-4056-ba0f-46be3d0ef11b" />
+```{image} ./img/densite_lieux_culturel_linéaire.png
+:alt: densite_lieux_culturel_linéaire
+:class: bg-primary mb-1
+:width: 2000px
+:align: left
+```
 
 _Figure 5 : Carte de la densité de lieux culturels par quartier (nb / km²), Échelle de couleur logarithmique_
-<img width="2644" height="2459" alt="densite_lieux_culturel_log" src="https://github.com/user-attachments/assets/2641c7d8-3f58-4593-a135-eb73c204e731" />
+```{image} ./img/densite_lieux_culturel_log.png
+:alt: densite_lieux_culturel_log
+:class: bg-primary mb-1
+:width: 2000px
+:align: left
+```
 
 _Figure 6 : Distribution du nombre de lieux culturels par quartier_
-<img width="3486" height="2467" alt="distribution_nb_lieux_culturels(1)" src="https://github.com/user-attachments/assets/9b782baa-d99d-460a-904b-31b23f7b4998" />
+```{image} ./img/distribution_nb_lieux_culturels.png
+:alt: distribution_nb_lieux_culturels.png
+:class: bg-primary mb-1
+:width: 2000px
+:align: left
+```
 
 _Figure 7 : Corrélations de Spearman et de Pearson_
-<img width="3859" height="1776" alt="corr_spearman_pearson" src="https://github.com/user-attachments/assets/1b220daa-b613-480b-be94-fa8ecdbf8989" />
+```{image} ./img/corr_spearman_pearson.png
+:alt: corr_spearman_pearson
+:class: bg-primary mb-1
+:width: 2000px
+:align: left
+```
 
 _Figure 8 : Tableau des R², RMSE, MAE_
-<img width="1630" height="321" alt="tableau_r2_rmse_mae" src="https://github.com/user-attachments/assets/972a06c9-cad1-47a8-8444-18c26c8b2b02" />
+```{image} ./img/image_paysage.jpeg
+:alt: image_paysage
+:class: bg-primary mb-1
+:width: 2000px
+:align: left
+```
 
 _Figure 9 : Carte de la densité des lieux culturels prédite_
-<img width="2794" height="1949" alt="densite_predite(1)" src="https://github.com/user-attachments/assets/3d9a1536-351e-49cd-8769-0decfbe2a39b" />
+```{image} ./img/tableau_r2_rmse_mae.png
+:alt: tableau_r2_rmse_mae.png
+:class: bg-primary mb-1
+:width: 2000px
+:align: left
+```
 
 _Figure 10 : Carte des résidus_
-<img width="2842" height="1949" alt="carte_residus" src="https://github.com/user-attachments/assets/c59bc48a-9958-4ca5-bd0c-010bea7225fc" />
+```{image} ./img/carte_residus.png
+:alt: carte_residus.png
+:class: bg-primary mb-1
+:width: 2000px
+:align: left
+```
 
 _Figure 11 : Tableau des résultats_
-<img width="1746" height="673" alt="results_densite_culturelle_loo" src="https://github.com/user-attachments/assets/5ec37d75-66f8-4528-9ae7-a5c91a55c697" />
+```{image} ./img/results_densite_culturelle_loo.png
+:alt: results_densite_culturelle_loo
+:class: bg-primary mb-1
+:width: 2000px
+:align: left
+```
 
 _Figure 12 : Carte de l'incertitude des prédictions_
-<img width="2794" height="1951" alt="incertitudes_predictions(1)" src="https://github.com/user-attachments/assets/a3c7f3fc-a27d-4f35-a99d-7c719be91ebd" />
+```{image} ./img/incertitudes_predictions.png
+:alt: incertitudes_predictions
+:class: bg-primary mb-1
+:width: 2000px
+:align: left
+```
 
 
