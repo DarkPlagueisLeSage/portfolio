@@ -1,7 +1,7 @@
 # À propos
 
 ```{image} ./img/image_paysage.jpeg
-:alt: Photo de profil
+:alt: image_paysage
 :class: bg-primary mb-1
 :width: 2000px
 :align: left
