@@ -133,7 +133,7 @@ _Figure 5 : Carte de la densité de lieux culturels par quartier (nb / km²), É
 
 _Figure 6 : Distribution du nombre de lieux culturels par quartier_
 ```{image} ./img/distribution_nb_lieux_culturels.png
-:alt: distribution_nb_lieux_culturels.png
+:alt: distribution_nb_lieux_culturels
 :class: bg-primary mb-1
 :width: 2000px
 :align: left
@@ -148,16 +148,16 @@ _Figure 7 : Corrélations de Spearman et de Pearson_
 ```
 
 _Figure 8 : Tableau des R², RMSE, MAE_
-```{image} ./img/image_paysage.jpeg
-:alt: image_paysage
+```{image} ./img/tableau_r2_rmse_mae.png
+:alt: tableau_r2_rmse_mae
 :class: bg-primary mb-1
 :width: 2000px
 :align: left
 ```
 
 _Figure 9 : Carte de la densité des lieux culturels prédite_
-```{image} ./img/tableau_r2_rmse_mae.png
-:alt: tableau_r2_rmse_mae.png
+```{image} ./img/densite_predite.png
+:alt: densite_predite
 :class: bg-primary mb-1
 :width: 2000px
 :align: left
@@ -165,7 +165,7 @@ _Figure 9 : Carte de la densité des lieux culturels prédite_
 
 _Figure 10 : Carte des résidus_
 ```{image} ./img/carte_residus.png
-:alt: carte_residus.png
+:alt: carte_residus
 :class: bg-primary mb-1
 :width: 2000px
 :align: left
