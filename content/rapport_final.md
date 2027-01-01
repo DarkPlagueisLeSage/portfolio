@@ -98,6 +98,9 @@ https://unils-my.sharepoint.com/:u:/r/personal/timothee_schellenberg_unil_ch/_la
 
 ## **Annexes**
 
+### **Utilisation de l'IA**
+L'IA a été utilisée pour aider à la création des codes pythons, pour résoudre certains bugs et pour l'orthographe.
+
 ### **Figures**
 
 ```{image} ./img/schema_chaine_schellenberg_timothee_fond_blanc.png
