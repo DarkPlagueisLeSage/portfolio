@@ -93,7 +93,7 @@ En somme, en réponse à la question de recherche, les résultats suggèrent don
 
 Ce lien possède tous les fichiers du projet.
 
-https://unils-my.sharepoint.com/:u:/r/personal/timothee_schellenberg_unil_ch/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Ftimothee%5Fschellenberg%5Funil%5Fch%2FDocuments%2Fschellenberg%5Ftimothee%5Fprojet%2Ezip&parent=%2Fpersonal%2Ftimothee%5Fschellenberg%5Funil%5Fch%2FDocuments&share=cQozujez0KBXSbQbyMQAFrdeEgUDRhx1WsndVvqhtrCf5RXd5A 
+https://unils-my.sharepoint.com/:u:/r/personal/timothee_schellenberg_unil_ch/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Ftimothee%5Fschellenberg%5Funil%5Fch%2FDocuments%2Fschellenberg%5Ftimothee%5Fprojet%2Ezip&parent=%2Fpersonal%2Ftimothee%5Fschellenberg%5Funil%5Fch%2FDocuments&share=cQp2pAccwuCnRLtr%5FY4QCf4yEgUDRmjZAKvMCP70IuuZIa2%5FLA
 
 ## **Annexes**
 
